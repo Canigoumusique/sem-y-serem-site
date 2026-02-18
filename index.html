@@ -1,0 +1,204 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Association Sem Y Serem</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Verdana, Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* BANNIERE */
+header{
+    background:repeating-linear-gradient(
+        180deg,
+        #c40000 0px,
+        #c40000 40px,
+        #ffd700 40px,
+        #ffd700 80px
+    );
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:42px;
+    background:rgba(0,0,0,0.4);
+    display:inline-block;
+    padding:15px 25px;
+    border-radius:8px;
+}
+
+/* CONTENU */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+    background:white;
+}
+
+/* TITRES */
+h2{
+    border-left:6px solid #CC0000;
+    padding-left:10px;
+    margin-top:40px;
+}
+
+/* BLOCS BILINGUES */
+.bilingue{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.bilingue-col{
+    flex:1;
+    min-width:280px;
+}
+
+/* COLONNES TEXTE */
+.cols{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.col{
+    flex:1;
+    min-width:300px;
+}
+
+/* GALERIE */
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    max-width:250px;
+    border-radius:8px;
+}
+
+/* CONTACT */
+.contact{
+    background:#eee;
+    padding:15px;
+    border-radius:8px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#333;
+    color:white;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sem Y Serem<br>Promoció i defensa de la cultura catalana</h1>
+</header>
+
+<!-- ACTUALITES -->
+<div class="bilingue" style="background:#fafafa; padding:20px;">
+<div class="bilingue-col">
+<h2>Actualitats</h2>
+<ul>
+<li><strong>Darrera actualitat :</strong> Olhada</li>
+<li><strong>Pròxima repetició :</strong> Dia / hora</li>
+<li><strong>Pròxim concert :</strong> Lloc / data</li>
+</ul>
+</div>
+
+<div class="bilingue-col">
+<h2 style="text-align:right;">Actualités</h2>
+<ul>
+<li><strong>Dernière actualité :</strong> Olhada</li>
+<li><strong>Prochaine répétition :</strong> Jour / heure</li>
+<li><strong>Prochain concert :</strong> Lieu / date</li>
+</ul>
+</div>
+</div>
+
+<div class="container">
+
+<!-- QUI SOMMES NOUS -->
+<div class="bilingue">
+<div class="bilingue-col">
+<h2>Qui som?</h2>
+</div>
+
+<div class="bilingue-col">
+<h2 style="text-align:right;">Qui sommes-nous ?</h2>
+</div>
+</div>
+
+<div class="cols">
+
+<div class="col">
+<p>El nostre grup aplega persones que viuen al Vallespir i que volen impregnar-se de la cultura catalana i fer-la viure.</p>
+<p>La nostra ambició és crear vincles socials, sobretot entre la gent gran.</p>
+<p>Les nostres activitats s’organitzen al voltant de dos eixos principals: el cant coral en llengua catalana i la dansa de la sardana.</p>
+<p>La coral és dirigida per una directora i acompanyada per músics amateurs que toquen diversos instruments: guitarra, ukelele i acordió.</p>
+<p>El taller de sardanes és animat per una sardanista catalana experimentada, que transmet amb passió el seu art de la dansa tradicional.</p>
+</div>
+
+<div class="col">
+<p>Notre groupe rassemble des personnes vivant dans la région du Vallespir et désireuses de s’imprégner de la culture catalane et de la promouvoir.</p>
+<p>Notre ambition est de créer du lien social, en particulier auprès des personnes âgées.</p>
+<p>Nos activités s’articulent autour de deux pôles principaux : le chant choral en langue catalane et la danse de la sardane.</p>
+<p>La chorale est dirigée par une cheffe de chœur et accompagnée par des musiciens amateurs jouant de différents instruments : guitare, ukulélé et accordéon.</p>
+<p>L’atelier de sardane est animé par une sardaniste catalane expérimentée, qui transmet avec passion son art de la danse traditionnelle.</p>
+</div>
+
+</div>
+
+<!-- REPRESENTATIONS -->
+<h2>Darreres representacions<br>Nos dernières représentations</h2>
+
+<div class="gallery">
+<img src="pics/Fete_24-06-21a.jpg" alt="Représentation">
+<img src="pics/Fete_24-06-21b.jpg" alt="Représentation">
+<img src="pics/Fete_24-06-21c.jpg" alt="Représentation">
+</div>
+
+<!-- YOUTUBE -->
+<h2>Escoltar-nos<br>Nous écouter</h2>
+
+<a href="https://www.youtube.com/watch?v=viVgSQ1A3cY" target="_blank">
+<img src="https://img.youtube.com/vi/viVgSQ1A3cY/hqdefault.jpg"
+     alt="Voir la vidéo"
+     style="max-width:100%; height:auto;">
+<br>
+🎵 Voir la vidéo sur YouTube
+</a>
+
+<!-- CONTACT -->
+<h2>Com contactar-nos per a una actuació<br>Comment nous joindre pour une représentation</h2>
+
+<div class="contact">
+<p>Email : contact@semyserem.fr</p>
+<p>Téléphone : 06 00 00 00 00</p>
+<p>Vallespir — Pyrénées-Orientales</p>
+</div>
+
+</div>
+
+<footer>
+© Sem Y Serem — Promoció i defensa de la cultura catalana
+</footer>
+
+</body>
+</html>
